@@ -1,1 +1,1 @@
-Avantium is an open-source framework for building and managing interoperable orchestration systems through a modular, deterministic architecture that supports federated operations.
+Avantium is a platform for building and managing interoperable orchestration systems through a modular, deterministic architecture that supports federated operations.
